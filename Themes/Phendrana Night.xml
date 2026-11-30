@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WinepressTheme name="Phendrana Night">
+  <Color id="bgCanvas" value="ff0e0e0e"/>
+  <Color id="panelCard" value="ff0c0c0c"/>
+  <Color id="drawerCard" value="ff0e0e0e"/>
+  <Color id="borderLine" value="ff565656"/>
+  <Color id="scopeGrid" value="ff292929"/>
+  <Color id="textPrimary" value="ffc7c7c7"/>
+  <Color id="textMuted" value="ff8e8e8e"/>
+  <Color id="accentDeep" value="ff000000"/>
+  <Color id="accentPrimary" value="ffffffff"/>
+  <Color id="accentSecondary" value="ffffffff"/>
+</WinepressTheme>

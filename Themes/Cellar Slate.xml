@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WinepressTheme name="Cellar Slate">
+  <Color id="bgCanvas" value="ff0e1114"/>
+  <Color id="panelCard" value="ff171c21"/>
+  <Color id="drawerCard" value="ff1f262d"/>
+  <Color id="borderLine" value="ff2d3742"/>
+  <Color id="scopeGrid" value="ff222a33"/>
+  <Color id="textPrimary" value="ffe6e9ed"/>
+  <Color id="textMuted" value="ff8e99a6"/>
+  <Color id="accentDeep" value="ff256d6b"/>
+  <Color id="accentPrimary" value="ff3fb5b0"/>
+  <Color id="accentSecondary" value="ffe08a4f"/>
+</WinepressTheme>

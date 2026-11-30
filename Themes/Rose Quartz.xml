@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WinepressTheme name="Rose Quartz">
+  <Color id="bgCanvas"        value="FFF6EFEA"/>
+  <Color id="panelCard"       value="FFECE1DA"/>
+  <Color id="drawerCard"      value="FFE2D4CB"/>
+  <Color id="borderLine"      value="FFCBB8AD"/>
+  <Color id="scopeGrid"       value="FFD9C9BF"/>
+  <Color id="textPrimary"     value="FF241B1E"/>
+  <Color id="textMuted"       value="FF6E5C61"/>
+  <Color id="accentDeep"      value="FF7A2E4D"/>
+  <Color id="accentPrimary"   value="FFA83E67"/>
+  <Color id="accentSecondary" value="FFC46A2B"/>
+</WinepressTheme>

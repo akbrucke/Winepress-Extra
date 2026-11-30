@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WinepressTheme name="Variac Amber">
+  <Color id="bgCanvas"        value="FF110D0A"/>
+  <Color id="panelCard"       value="FF1C1510"/>
+  <Color id="drawerCard"      value="FF261C15"/>
+  <Color id="borderLine"      value="FF3D2D21"/>
+  <Color id="scopeGrid"       value="FF2E2118"/>
+  <Color id="textPrimary"     value="FFEDE6DC"/>
+  <Color id="textMuted"       value="FFA39686"/>
+  <Color id="accentDeep"      value="FF9C5418"/>
+  <Color id="accentPrimary"   value="FFE58B2E"/>
+  <Color id="accentSecondary" value="FFD4B44C"/>
+</WinepressTheme>
