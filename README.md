@@ -2,3 +2,18 @@
 Feel free to contribute your own via pull requests!
 
 ### Theme Screenshots
+**Cellar Slate**  
+
+![Cellar Slate theme](Theme%20Screenshots/Cellar%20Slate.png)  
+
+**Phendrana Night**  
+
+![Phendrana Night theme](Theme%20Screenshots/Phendrana%20Night.png)  
+
+**Rose Quartz**  
+
+![Rose Quartz theme](Theme%20Screenshots/Rose%20Quartz.png)
+
+**Variac Amber**
+
+![Variac Amber theme](Theme%20Screenshots/Variac%20Amber.png)
