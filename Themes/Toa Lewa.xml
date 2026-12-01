@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WinepressTheme name="Toa Lewa">
+  <Color id="bgCanvas" value="ff090c09"/>
+  <Color id="panelCard" value="ff0e190e"/>
+  <Color id="drawerCard" value="ff0f1b12"/>
+  <Color id="borderLine" value="ff1d3b21"/>
+  <Color id="scopeGrid" value="ff15282b"/>
+  <Color id="textPrimary" value="ffe2eae3"/>
+  <Color id="textMuted" value="ff98a69a"/>
+  <Color id="accentDeep" value="ff239e1b"/>
+  <Color id="accentPrimary" value="ff3dd449"/>
+  <Color id="accentSecondary" value="ff4ce5e5"/>
+</WinepressTheme>
