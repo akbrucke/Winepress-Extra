@@ -4,9 +4,29 @@ Feel free to contribute your own via pull requests!
 To get Winepress, head to the [**main repo.**](https://github.com/akbrucke/Winepress)
 
 ### Theme Screenshots
+**Akumajou Densetsu**  
+
+![Akumajou Densetsu theme](Theme%20Screenshots/Akumajou%20Densetsu.png)  
+
 **Cellar Slate**  
 
 ![Cellar Slate theme](Theme%20Screenshots/Cellar%20Slate.png)  
+
+**Classy**  
+
+![Classy theme](Theme%20Screenshots/Classy.png)  
+
+**Darkwave**  
+
+![Darkwave theme](Theme%20Screenshots/Darkwave.png)  
+
+**Dracula's Curse**  
+
+![Dracula's Curse theme](Theme%20Screenshots/Dracula's%20Curse.png)  
+
+**Kid A**  
+
+![Kid A theme](Theme%20Screenshots/Kid%20A.png)  
 
 **Phendrana Night**  
 
