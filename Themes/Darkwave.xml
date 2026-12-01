@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WinepressTheme name="Darkwave">
+  <Color id="bgCanvas"        value="FF09070F"/>
+  <Color id="panelCard"       value="FF130F1F"/>
+  <Color id="drawerCard"      value="FF1B152B"/>
+  <Color id="borderLine"      value="FF33264D"/>
+  <Color id="scopeGrid"       value="FF221A36"/>
+  <Color id="textPrimary"     value="FFE6E1F2"/>
+  <Color id="textMuted"       value="FF9388AD"/>
+  <Color id="accentDeep"      value="FF5E1B6E"/>
+  <Color id="accentPrimary"   value="FFB833D9"/>
+  <Color id="accentSecondary" value="FF38B6CC"/>
+</WinepressTheme>

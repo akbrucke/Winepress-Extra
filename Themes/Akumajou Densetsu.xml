@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WinepressTheme name="Akumajou Densetsu (JP)">
+  <Color id="bgCanvas"        value="FF090808"/>
+  <Color id="panelCard"       value="FF161311"/>
+  <Color id="drawerCard"      value="FF1F1A17"/>
+  <Color id="borderLine"      value="FF3D3126"/>
+  <Color id="scopeGrid"       value="FF29211B"/>
+  <Color id="textPrimary"     value="FFF0E6D2"/>
+  <Color id="textMuted"       value="FFA69882"/>
+  <Color id="accentDeep"      value="FF7A1919"/>
+  <Color id="accentPrimary"   value="FFD4AF37"/>
+  <Color id="accentSecondary" value="FF2E8B75"/>
+</WinepressTheme>

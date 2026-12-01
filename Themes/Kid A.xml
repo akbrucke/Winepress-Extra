@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WinepressTheme name="Kid A">
+  <Color id="bgCanvas"        value="FF0B0C0E"/>
+  <Color id="panelCard"       value="FF16181C"/>
+  <Color id="drawerCard"      value="FF1F2228"/>
+  <Color id="borderLine"      value="FF343942"/>
+  <Color id="scopeGrid"       value="FF23272E"/>
+  <Color id="textPrimary"     value="FFF2F4F7"/>
+  <Color id="textMuted"       value="FF8D94A0"/>
+  <Color id="accentDeep"      value="FF7D191E"/>
+  <Color id="accentPrimary"   value="FFD62828"/>
+  <Color id="accentSecondary" value="FFA8DADC"/>
+</WinepressTheme>

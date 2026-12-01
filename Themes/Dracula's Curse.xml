@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WinepressTheme name="Dracula's Curse (US)">
+  <Color id="bgCanvas"        value="FF0A0D16"/>
+  <Color id="panelCard"       value="FF121829"/>
+  <Color id="drawerCard"      value="FF192138"/>
+  <Color id="borderLine"      value="FF2D3A5E"/>
+  <Color id="scopeGrid"       value="FF1E2742"/>
+  <Color id="textPrimary"     value="FFF2EAD3"/>
+  <Color id="textMuted"       value="FF9BA4BD"/>
+  <Color id="accentDeep"      value="FF8F1D24"/>
+  <Color id="accentPrimary"   value="FFE5A93B"/>
+  <Color id="accentSecondary" value="FFD9383A"/>
+</WinepressTheme>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<WinepressTheme name="Classy">
+  <Color id="bgCanvas" value="ff211c1c"/>
+  <Color id="panelCard" value="ff383030"/>
+  <Color id="drawerCard" value="ff383030"/>
+  <Color id="borderLine" value="ff383030"/>
+  <Color id="scopeGrid" value="ff946464"/>
+  <Color id="textPrimary" value="ffffffff"/>
+  <Color id="textMuted" value="ffa5a5a5"/>
+  <Color id="accentDeep" value="ff662828"/>
+  <Color id="accentPrimary" value="ffdc3f3f"/>
+  <Color id="accentSecondary" value="ffd2be65"/>
+</WinepressTheme>
