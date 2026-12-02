@@ -1,4 +1,4 @@
-## A collection of extra presets and themes for Winepress
+## A collection of extra themes (and soon presets) for Winepress
 Feel free to contribute your own via pull requests!  
 
 To get Winepress, head to the [**main repo.**](https://github.com/akbrucke/Winepress)
